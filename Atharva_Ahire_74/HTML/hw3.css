@@ -1,0 +1,12 @@
+body {
+    background-color: red !important;
+}
+
+header {
+    background-color: blue !important;
+    padding: 30px;
+}
+
+.logo {
+    color: white;
+}
